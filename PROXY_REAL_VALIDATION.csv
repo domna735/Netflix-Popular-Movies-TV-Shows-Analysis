@@ -1,0 +1,2 @@
+pearson_correlation,spearman_correlation,mae_0_100,rmse_0_100,precision_at_50,precision_at_100,samples_compared
+0.3498721243039685,0.34129801975530966,23.063782955251753,27.633410814933203,0.3,0.39,8318
